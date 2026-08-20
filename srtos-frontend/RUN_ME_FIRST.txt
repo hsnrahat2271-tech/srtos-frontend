@@ -1,0 +1,7 @@
+1. Start the separate srtos-qld backend first on http://127.0.0.1:4173.
+2. Open a terminal in this frontend folder.
+3. Run: npm install
+4. Run: npm test -- --watchAll=false
+5. Run: npm start
+6. Open: http://localhost:3000
+7. Register/login, then check Dashboard -> Saved Routes -> Alerts -> Profile.

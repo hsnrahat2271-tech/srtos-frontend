@@ -1,0 +1,22 @@
+SRTOS QLD ASSESSMENT 3 FRONTEND – FINAL QA
+Date: 19 August 2026
+
+React test:
+- App.test.js: PASS (1 test, 0 failed)
+
+Production build:
+- react-scripts build: PASS / compiled successfully
+- Optimized production bundle generated successfully.
+
+Integration contract checked against backend:
+- Register/login response token storage.
+- Session restore through GET /api/profile.
+- Bearer token attached to protected requests.
+- Saved-route camelCase fields aligned with backend.
+- Favourite/use/delete endpoints aligned.
+- Alert-preference camelCase fields aligned.
+- Unsupported delivery channels clearly disabled/unavailable.
+- Dashboard values use API data rather than hard-coded zeros.
+
+Browser E2E limitation:
+- The execution sandbox blocks Chromium navigation to localhost with an administrator policy, so a true browser-driven localhost click-through could not be certified here. Backend API integration tests plus frontend test/build checks passed.
