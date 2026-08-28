@@ -1,0 +1,1 @@
+src/data/gtfs-index.json is generated from the official Translink SEQ GTFS dataset and is excluded from this code-only submission archive to keep the source package compact. The deployed application includes the generated GTFS index.

@@ -1,0 +1,6 @@
+{
+  "name":"srtos-qld-a3-lovable-manual-integration",
+  "private":true,
+  "type":"module",
+  "scripts":{"test":"node tests/verify-overlay.mjs","apply":"node apply-a3-overlay.mjs"}
+}

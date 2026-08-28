@@ -1,0 +1,17 @@
+SRTOS QLD A3 FRONTEND MANUAL-INTEGRATION VERIFICATION
+
+node tests/verify-overlay.mjs: PASS
+- 10 source files present.
+- credentials: include session transport present.
+- auth session restore/logout present.
+- existing /api/journey planner retained.
+- Save this route + saved-route usage path present.
+- favourite + Plan this route present.
+- alert preferences + current /api/live sync present.
+- MySQL stored-alert retrieval path present.
+- Account navigation present.
+- no Supabase dependency in the overlay.
+- no localStorage authentication token.
+
+Overlay copy/backup simulation: PASS.
+Windows path handling in apply-a3-overlay.mjs uses fileURLToPath for cross-platform reliability.
